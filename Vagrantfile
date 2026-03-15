@@ -8,7 +8,8 @@ Vagrant.configure("2") do |config|
 	bio641.vm.synced_folder ".", "/vagrant", disabled: true
 	bio641.vm.provider "hyperv" do |h|
    h.enable_virtualization_extensions = true
- end
+	end
+	end
  
  config.vm.define "web" do |bio642|
 	bio642.vm.define "bio64_2"
@@ -18,6 +19,7 @@ Vagrant.configure("2") do |config|
 	bio642.vm.synced_folder ".", "/vagrant", disabled: true
 	bio642.vm.provider "hyperv" do |h|
    h.enable_virtualization_extensions = true
- end
+	end
+	end
  
 end
